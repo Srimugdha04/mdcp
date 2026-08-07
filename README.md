@@ -20,3 +20,6 @@ commands:
   pip install requirements
   create virtual env
   run app.py
+credintials:
+         "teja@icici.com": {"pass": "admin123", "name": "VENKATA TEJA", "bankId": "B2"},
+        "bharath@sbi.com": {"pass": "admin123", "name": "BHARATH", "bankId": "B1"}
